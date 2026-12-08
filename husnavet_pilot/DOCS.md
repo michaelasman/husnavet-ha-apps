@@ -4,15 +4,15 @@
 
 1. Öppna **Inställningar → Appar → Installera app → tre punkter → Registries**. Lägg till `ghcr.io` med ditt GitHub-användarnamn och en giltig GitHub-token (classic) med `read:packages` för det privata containerpaketet.
 2. Välj **tre punkter → Förråd/Repositories** och lägg till `https://github.com/michaelasman/husnavet-ha-apps`.
-3. Öppna **Husnavet Pilot**, kontrollera version 0.7.0 och välj **Installera**. När installationen är klar väljer du **Starta** och sedan **Öppna webbgränssnittet**. Kontrollera att 21 av 21 syntetiska testfall är godkända.
+3. Öppna **Husnavet HA**, kontrollera version 0.9.2 och välj **Installera**. När installationen är klar väljer du **Starta** och sedan **Öppna webbgränssnittet**. Kontrollera att 21 av 21 syntetiska testfall är godkända.
 
 ## Uppdatera en befintlig installation
 
 Du kan återanvända de sparade registeruppgifterna.
 
-1. Under **Inställningar → System → Uppdateringar**, sök efter Husnavet Pilot 0.7.0. Behåll säkerhetskopiering av föregående appversion aktiverad och välj **Uppdatera**.
-2. Om uppdateringsentiteten saknas, öppna Home Assistant CLI i Terminal på iPhone. Kontrollera installerad och tillgänglig version med `ha apps info 8f2ed67e_husnavet_pilot`. När 0.7.0 erbjuds, kör `ha apps update 8f2ed67e_husnavet_pilot --backup` och kontrollera versionen igen.
-3. Öppna **Inställningar → Appar → Husnavet Pilot**, välj **Starta** vid behov och **Öppna webbgränssnittet**. Kontrollera versionen och 21 av 21 godkända syntetiska testfall. Livedata, anslutningen för värmeråd och jämförelsehistoriken är avstängda som standard.
+1. Under **Inställningar → System → Uppdateringar**, sök efter Husnavet HA 0.9.2. Behåll säkerhetskopiering av föregående appversion aktiverad och välj **Uppdatera**.
+2. Om uppdateringsentiteten saknas, öppna Home Assistant CLI i Terminal på iPhone. Kontrollera installerad och tillgänglig version med `ha apps info 8f2ed67e_husnavet_pilot`. När 0.9.2 erbjuds, kör `ha apps update 8f2ed67e_husnavet_pilot --backup` och kontrollera versionen igen.
+3. Öppna **Inställningar → Appar → Husnavet HA**, välj **Starta** vid behov och **Öppna webbgränssnittet**. Kontrollera versionen och 21 av 21 godkända syntetiska testfall. Livedata, anslutningen för värmeråd och jämförelsehistoriken är avstängda som standard.
 
 ## Aktivera valfria källor
 
@@ -58,6 +58,14 @@ Aktivera `advisory_history_enabled` först efter att värmeråd har konfigurerat
 
 Slå på `vv_offload_enabled` i det bemannade bytet med Husnavet Core. Behåll valda leverantörsinställningar, den befintliga lokala porten, `advisory_enabled` och `advisory_token`. Core väljer en lokal underhållsberäkning när Green saknas och återgår automatiskt när ett giltigt svar kommer tillbaka. Homey behåller manuell VV, lokalt stopp och husvärme.
 
+## Mobilnotis via Home Assistant
+
+Ange namnet på din mobila notistjänst i `ha_notify_service`, exempelvis `mobile_app_min_telefon`. Spara och starta om appen. Öppna appens webbgränssnitt, välj **Skicka testnotis** och kontrollera att den kommer fram. Tjänstnamnet anges utan prefixet `notify.`.
+
+## Homey-observatör (valfri)
+
+Observatören är avstängd som standard. Öppna **Homey-observatörens status** i webbgränssnittet för att se anslutning och signaltäckning. Aktivera bara efter verifiering av den lokala Core-versionen, läsbehörigheten och en mottagen testnotis. Använd en separat Homey-nyckel med enbart läsbehörighet, lokalt HTTPS och de exakta Logic-ID:n från installationen. HA Core kan kvittera ett notisanrop. Kontrollera faktisk mottagning på telefonen.
+
 ## Återställning
 
-Skydda säkerhetskopior eftersom appens inställningar kan innehålla Tibber-token, delad token för värmeråd, hem-ID och koordinater. För att återgå till 0.5.0, stoppa appen och återställ säkerhetskopian från före uppdateringen. Version 0.6.0 behåller version 2 av leverantörslagringen. Återställ hela appens säkerhetskopia vid återgång. Aktivt värmeråd sparas endast i minnet och kräver en ny insamling efter omstart. Valfri jämförelsehistorik sparas separat. Aktiv styrning från Green kräver en senare uttrycklig integration.
+Skydda säkerhetskopior eftersom appens inställningar kan innehålla Tibber-token, delad token för värmeråd, hem-ID och koordinater. För att återgå till föregående version, stoppa appen och återställ säkerhetskopian från före uppdateringen. Återställ hela appens säkerhetskopia vid återgång. Aktivt värmeråd sparas endast i minnet och kräver en ny insamling efter omstart. Valfri jämförelsehistorik sparas separat. Aktiv styrning från Green kräver en senare uttrycklig integration.
