@@ -1,7 +1,7 @@
 {
   "name": "Husnavet HA",
   "description": "Elpris, väder och beräkningar för Husnavet Core.",
-  "version": "0.9.2",
+  "version": "0.9.6",
   "slug": "husnavet_pilot",
   "arch": [
     "aarch64"
@@ -35,6 +35,9 @@
     "homey_observer_homey_id": "str?",
     "homey_observer_installation_id": "str?",
     "homey_observer_logic_ids": "str?",
+    "homey_observer_device_id": "str?",
+    "homey_observer_device_token": "password?",
+    "homey_observer_core_build": "str?",
     "ha_notify_service": "match(^mobile_app_[a-z0-9_]{1,63}$)?",
     "advisory_token": "password?",
     "tibber_token": "password?",

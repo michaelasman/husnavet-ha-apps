@@ -4,14 +4,14 @@
 
 1. Öppna **Inställningar → Appar → Installera app → tre punkter → Registries**. Lägg till `ghcr.io` med ditt GitHub-användarnamn och en giltig GitHub-token (classic) med `read:packages` för det privata containerpaketet.
 2. Välj **tre punkter → Förråd/Repositories** och lägg till `https://github.com/michaelasman/husnavet-ha-apps`.
-3. Öppna **Husnavet HA**, kontrollera version 0.9.2 och välj **Installera**. När installationen är klar väljer du **Starta** och sedan **Öppna webbgränssnittet**. Kontrollera att 21 av 21 syntetiska testfall är godkända.
+3. Öppna **Husnavet HA**, kontrollera version 0.9.6 och välj **Installera**. När installationen är klar väljer du **Starta** och sedan **Öppna webbgränssnittet**. Kontrollera att 21 av 21 syntetiska testfall är godkända.
 
 ## Uppdatera en befintlig installation
 
 Du kan återanvända de sparade registeruppgifterna.
 
-1. Under **Inställningar → System → Uppdateringar**, sök efter Husnavet HA 0.9.2. Behåll säkerhetskopiering av föregående appversion aktiverad och välj **Uppdatera**.
-2. Om uppdateringsentiteten saknas, öppna Home Assistant CLI i Terminal på iPhone. Kontrollera installerad och tillgänglig version med `ha apps info 8f2ed67e_husnavet_pilot`. När 0.9.2 erbjuds, kör `ha apps update 8f2ed67e_husnavet_pilot --backup` och kontrollera versionen igen.
+1. Under **Inställningar → System → Uppdateringar**, sök efter Husnavet HA 0.9.6. Behåll säkerhetskopiering av föregående appversion aktiverad och välj **Uppdatera**.
+2. Om uppdateringsentiteten saknas, öppna Home Assistant CLI i Terminal på iPhone. Kontrollera installerad och tillgänglig version med `ha apps info 8f2ed67e_husnavet_pilot`. När 0.9.6 erbjuds, kör `ha apps update 8f2ed67e_husnavet_pilot --backup` och kontrollera versionen igen.
 3. Öppna **Inställningar → Appar → Husnavet HA**, välj **Starta** vid behov och **Öppna webbgränssnittet**. Kontrollera versionen och 21 av 21 godkända syntetiska testfall. Livedata, anslutningen för värmeråd och jämförelsehistoriken är avstängda som standard.
 
 ## Aktivera valfria källor

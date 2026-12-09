@@ -1,3 +1,5 @@
-# 0.9.2
+# 0.9.6
 
-Husnavet HA fortsätter på samma appinstallation. En mobilnotis kan verifieras via Home Assistant Core direkt från appens webbgränssnitt. Pris, väder, VV-beräkning och värmeråd använder den befintliga konfigurationen. Homey-observatören är avstängd som standard. Den sparar utestående aviseringar och följer upp okänd leverans med samma tagg ungefär var tionde minut.
+Green följer Request och Brain i minutkedjan och verifierar schemalagd Apply separat. En missad governance-körning behåller sin tidsgräns om förväntan försvinner.
+
+Green kräver en ny läsning från Homey när en värmekvittens låg i framtiden vid föregående läsning. Ursprungliga tider för värmekälla och zon bevaras. Green följer den inbyggda Core Health-enheten och matchar sina egna beräkningskvitton med Cores publicerade kohort. Avsiktligt pausade tjänster behåller sin incidenthistorik. En mobilnotis kan verifieras via Home Assistant Core direkt från appens webbgränssnitt. Pris, väder, VV-beräkning och värmeråd använder den befintliga konfigurationen. Homey-observatören är avstängd som standard. Den sparar utestående aviseringar och följer upp okänd leverans med samma tagg ungefär var tionde minut.
