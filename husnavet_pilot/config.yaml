@@ -1,7 +1,7 @@
 {
   "name": "Husnavet HA",
   "description": "Elpris, väder och beräkningar för Husnavet Core.",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "slug": "husnavet_pilot",
   "arch": [
     "aarch64"

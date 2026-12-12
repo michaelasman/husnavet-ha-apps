@@ -1,4 +1,6 @@
-# 0.9.6
+# 0.9.7
+
+Green följer publiceringstakten, kontrollerar klockornas giltighet och skiljer tillfälliga luckor från driftfel. Två nya värmekvittenser krävs för återhämtning. Ingress visar täckning och notisstatus.
 
 Green följer Request och Brain i minutkedjan och verifierar schemalagd Apply separat. En missad governance-körning behåller sin tidsgräns om förväntan försvinner.
 
