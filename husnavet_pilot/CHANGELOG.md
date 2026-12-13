@@ -1,4 +1,6 @@
-# 0.9.7
+# 0.9.8
+
+Green sparar tidigare lästa Apply-kvitton vid förskjuten publicering. Ingress visar vilket underlag som saknas och nästa planerade kontroll.
 
 Green följer publiceringstakten, kontrollerar klockornas giltighet och skiljer tillfälliga luckor från driftfel. Två nya värmekvittenser krävs för återhämtning. Ingress visar täckning och notisstatus.
 
